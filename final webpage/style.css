@@ -1,0 +1,30 @@
+
+.banner {
+	text-align:center;
+	padding:50px 20px;
+	background: whitesmoke;
+}
+
+.card {
+	background: floralwhite;
+	padding:20px;
+	margin-bottom: 20px;
+}
+
+.input, .textarea {
+	display: block;
+	width: 300px;
+	margin-bottom: 10px;
+	padding: 5px;
+}
+
+.button {
+	background: lightgrey;
+	color: white;
+	padding:10px;
+	cursor: pointer;
+}
+
+.button:hover {
+	background: lightslategrey;
+}

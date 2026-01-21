@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Info</title>
+	<link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body style="background-color: darkseagreen;">
+
+	<nav>
+		<h1 class="logo">Vacation Travelers</h1>
+
+		<ul>
+
+		<li><a href="index.html">Home page</a></li>
+		<li><a href="locations.html">Destinations</a></li>
+		<li><a href="message.html">Info</a></li>
+
+		</ul>
+	</nav>
+
+	<main class="content">
+		<h1>Info</h1>
+
+		<form id="infoform">
+			<input id="name" placeholder="Your Name">
+			<input id="email" placeholder="Your Email">
+			<input id="subject" placeholder="Subject">	
+			<textarea id="message" placeholder="Your Message"> </textarea>
+			<button id="sendButton"> Send informtion</button>
+		</form>
+
+	</main>
+
+	<script>
+		document.getElementbyId("sendButton").onclick= function(){alert("Thank you, your message has been recieved."); document.getElementbyId("infoform").reset()};
+	</script>
+
+</body>
+</html>
