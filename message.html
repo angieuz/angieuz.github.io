@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Info</title>
+	<link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body style="background-color: darkkhaki;">
+
+
+  <div style="
+    background-image: url('https://png.pngtree.com/background/20210711/original/pngtree-floral-literary-bud-yellow-women-s-banner-background-picture-image_1089005.jpg');
+    height: 250px;
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    color: darkkhaki;
+  ">
+    <h1 style="padding-top: 90px;">Send a message</h1>
+  </div>
+
+  
+  <nav style="background-color: floralwhite; padding: 15px 0;">
+    <ul style="
+      list-style: none;
+      display: flex;
+      justify-content: space-evenly;">
+      <li><a href="index.html">HOME</a></li>
+      <li><a href="locations.html">DESTINATIONS</a></li>
+      <li><a href="message.html">MESSAGE</a></li>
+      <li><a href="about.html">ABOUT US</a></li>
+    </ul>
+  </nav>
+
+ 
+  <main class="content">
+    <h1 style="color:floralwhite"align="center"> Message us here!</h1>
+    <h2 style="color: floralwhite" align="center"> Feel free to send us feedback or ask us questions!!</h2>
+
+    <form id="infoform">
+      <input type="text" id="name" placeholder="Your Name"><br><br>
+      <input type="email" id="email" placeholder="Your Email"><br><br>
+      <input type="text" id="subject" placeholder="Subject"><br><br>
+      <textarea id="message" placeholder="Your Message"></textarea><br><br>
+
+      <button type="button" id="sendButton">Send information</button>
+    </form>
+  </main>
+
+  <script>
+    document.getElementById("sendButton").onclick = function () {
+      alert("Thank you for the message! We will look at it shortly.");
+      document.getElementById("infoform").reset();
+    };
+  </script>
+<footer style="
+  background-color: floralwhite;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+">
+  <p style="margin: 5px;">© 2026 Places to Explore</p>
+  <p style="margin: 5px;">Made by Angie U</p>
+</footer>
+</body>
+</html>

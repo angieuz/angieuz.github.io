@@ -1,0 +1,64 @@
+
+.banner {
+  text-align: center;
+  padding: 50px 20px;
+  background: whitesmoke;
+}
+
+
+.card {
+  background: floralwhite;
+  padding: 50px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+}
+
+.images {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.images, .img {
+  width: 180px;
+  height: 140px;
+  border-radius: 5px;
+}
+
+
+.input, .textarea {
+  display: block;
+  width: 90%;
+  max-width: 400px;
+  margin-bottom: 10px;
+  padding: 5px;
+  border-radius: 5px;
+  border: 1px solid white;
+}
+
+.button {
+  background: lightgrey;
+  color: white;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.button:hover {
+  background-color:white;
+}
+
+}
+
+@media screen (max-width: 600px) {
+  .images {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .input, .textarea {
+    width: 100%;
+  }
+}
+
+
